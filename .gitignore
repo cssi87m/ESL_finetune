@@ -1,0 +1,7 @@
+/logs/
+/model/
+__pycache__/
+/.ipynb_checkpoints/
+/.vscode/
+/wandb/
+*code-workspace
